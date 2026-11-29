@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #0b0714; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #f5e9d0; display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#wrap { position: relative; width: 1280px; max-width: 100vw; }
+canvas { display: block; width: 100%; height: auto; background: #1a0f2e; border: 3px solid #3d2b5c; border-radius: 10px; }
+.overlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 14px; text-align: center;
+  background: rgba(8, 4, 18, 0.72); border-radius: 10px; padding: 24px;
+}
+.overlay.hidden { display: none; }
+h1 {
+  font-size: 64px; letter-spacing: 6px; color: #ffb347;
+  text-shadow: 0 0 24px rgba(255, 140, 0, 0.8), 0 4px 0 #7a2d00;
+}
+.tag { font-size: 20px; font-weight: bold; color: #9fd8ff; letter-spacing: 1px; }
+.sub { font-size: 15px; color: #d8c9a8; }
+button {
+  font-family: inherit; font-size: 22px; font-weight: bold; letter-spacing: 3px;
+  color: #1a0f00; background: linear-gradient(#ffd76a, #ff8c1a);
+  border: none; border-radius: 8px; padding: 14px 44px; cursor: pointer;
+  box-shadow: 0 4px 0 #8a3d00, 0 8px 18px rgba(0, 0, 0, 0.5);
+}
+button:hover { filter: brightness(1.12); }
+button:active { transform: translateY(3px); box-shadow: 0 1px 0 #8a3d00; }
+button.ghost {
+  background: transparent; color: #9fd8ff; border: 2px solid #9fd8ff;
+  font-size: 15px; padding: 10px 26px; box-shadow: none;
+}
+.controls { display: flex; gap: 48px; margin-top: 8px; }
+.pcol { text-align: left; background: rgba(255, 255, 255, 0.06); border-radius: 8px; padding: 14px 18px; }
+.pcol h2 { font-size: 16px; letter-spacing: 2px; margin-bottom: 8px; }
+.p1 h2 { color: #ffb347; }
+.p2 h2 { color: #7fe3ff; }
+.pcol p { font-size: 14px; line-height: 1.7; color: #e8ddc0; }
+.pcol b { color: #fff; background: rgba(255, 255, 255, 0.14); border-radius: 4px; padding: 1px 6px; }
+.hint { font-size: 13px; color: #b8a888; }
+.hint b { color: #fff; }

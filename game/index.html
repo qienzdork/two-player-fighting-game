@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="menu" class="overlay">
+    <h1>EMBER CLASH</h1>
+    <p class="tag">Kael the Ember Knight &nbsp;vs&nbsp; Nyx the Storm Rogue</p>
+    <p class="sub">Best of 3 rounds &middot; 60-second timer &middot; First to 2 round wins takes the crown</p>
+    <button id="startBtn" type="button">FIGHT</button>
+    <button id="demoBtn" type="button" class="ghost">WATCH DEMO FIGHT</button>
+    <div class="controls">
+      <div class="pcol p1">
+        <h2>PLAYER 1 — KAEL</h2>
+        <p><b>A / D</b> move &nbsp; <b>W</b> jump &nbsp; <b>S</b> block</p>
+        <p><b>F</b> ember jab &nbsp; <b>G</b> heavy slash &nbsp; <b>H</b> fireball</p>
+      </div>
+      <div class="pcol p2">
+        <h2>PLAYER 2 — NYX</h2>
+        <p><b>&larr; / &rarr;</b> move &nbsp; <b>&uarr;</b> jump &nbsp; <b>&darr;</b> block</p>
+        <p><b>,</b> storm jab &nbsp; <b>.</b> heavy kick &nbsp; <b>/</b> lightning dash</p>
+      </div>
+    </div>
+    <p class="hint">Mouse: click FIGHT to start, REMATCH to fight again. Press <b>R</b> any time for a rematch.</p>
+  </div>
+  <div id="endcard" class="overlay hidden">
+    <h1 id="endTitle">KAEL WINS</h1>
+    <p id="endSub" class="sub">2 &ndash; 0 &middot; The ember still burns</p>
+    <button id="rematchBtn" type="button">REMATCH</button>
+    <button id="menuBtn" type="button" class="ghost">MAIN MENU</button>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
