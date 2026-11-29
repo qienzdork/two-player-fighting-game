@@ -1,6 +1,6 @@
-![Competition](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)
-![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/qienzdork/two-player-fighting-game/rank.svg)
-![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/qienzdork/two-player-fighting-game/reward.svg)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/qienzdork/two-player-fighting-game/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/qienzdork/two-player-fighting-game/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 # Ember Clash — Two-Player Fighting Game
 
