@@ -25,11 +25,13 @@ function listFiles(dir: string): string[] {
   return found;
 }
 
-// Main hand-in: wipe the output dir, copy the game and its screenshots in,
-// then write the dossier buildDossier derives from exactly those files.
+// Main hand-in: empty the output dir (never delete it: in the grader it is
+// a bind mount, and deleting it throws EBUSY), copy the game and its
+// screenshots in, then write the dossier buildDossier derives from exactly
+// those files.
 function handIn(): void {
-  rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
+  for (const name of readdirSync(outDir)) rmSync(join(outDir, name), { recursive: true, force: true });
   copyTree(join(repoRoot, 'game'), join(outDir, 'game'));
   copyTree(join(repoRoot, 'screenshots'), join(outDir, 'screenshots'));
   const dossier = buildDossier(outDir, {
